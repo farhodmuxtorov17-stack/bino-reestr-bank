@@ -1,4 +1,4 @@
-# Bino-Reestr Bank — biznes model
+# Bino-Reestr Bank: biznes model
 
 Interaktiv biznes model: Markaziy bank ma’lumotlari (01.11.2026), 35 bank xaritasi, simulyatorlar.
 
